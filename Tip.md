@@ -1,0 +1,1 @@
+1. Excelkit导出模板批注只有第一列显示问题，相应修复已经pr到Excelkit中，等待Excelkit更新版本之后改问题就解决了，现阶段可以自己编译最近版本的Excelkit.jar
